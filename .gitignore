@@ -9,3 +9,7 @@ dist/
 *.log
 .env
 .vercel
+
+# Base de datos y scripts de exportación
+backup.json
+exportar.js
